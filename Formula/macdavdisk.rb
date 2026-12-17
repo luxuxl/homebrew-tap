@@ -1,7 +1,7 @@
 class Macdavdisk < Formula
   desc "Mount WebDAV as a macOS disk via a user-space NFSv3 server"
   homepage "https://github.com/luxuxl/macdavdisk"
-  version "latest"
+  version "1.0.0"
 
   on_arm do
     url "https://github.com/luxuxl/macdavdisk/releases/download/v1.0.0/davmount-1.0.0.arm64.tar.gz"
