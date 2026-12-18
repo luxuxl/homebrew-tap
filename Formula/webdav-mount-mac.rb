@@ -4,8 +4,8 @@ class WebdavMountMac < Formula
   version "1.0.0"
 
   on_arm do
-    url "https://github.com/luxuxl/webdav-mount-mac/releases/download/v1.0.0/webdav-mount-1.0.0.arm64.tar.gz"
-    sha256 "209ee73b5e2d801eec47184c41c733bd2d98e94cae9a5e85ae8bd3edfc837536"
+    url "https://github.com/luxuxl/webdav-mount-mac/releases/download/v1.0.0/webdav-mount-1.0.0-arm64.tar.gz"
+    sha256 "3144e65567486bc4d2fa8e92f63777b8dc77ac0e0a44f62f5c713ee288054947"
   end
 
   def install
