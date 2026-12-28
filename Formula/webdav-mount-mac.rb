@@ -1,16 +1,16 @@
 class WebdavMountMac < Formula
   desc "Mount WebDAV as a macOS disk via a user-space NFSv3 server"
   homepage "https://github.com/luxuxl/webdav-mount-mac"
-  version "1.0.13"
+  version "1.0.14"
 
   on_arm do
-    url "https://github.com/luxuxl/webdav-mount-mac/releases/download/v1.0.13/webdav-mount-1.0.13-arm64.tar.gz"
-    sha256 "fba6c54a1c88c0275d0ae3f5f64d49a580692b046e1e8acc71aedb5d63940caf"
+    url "https://github.com/luxuxl/webdav-mount-mac/releases/download/v1.0.14/webdav-mount-1.0.14-arm64.tar.gz"
+    sha256 "6b3841e8f009caf3b52fea32b2e8a9d3141071890eff5bbc4883a882a2f3c670"
   end
 
   on_intel do
-    url "https://github.com/luxuxl/webdav-mount-mac/releases/download/v1.0.13/webdav-mount-1.0.13-amd64.tar.gz"
-    sha256 "8df263a72d757335ac5dad1a8018b9b7eeaa37d5fc4d674efa3252204eebcae7"
+    url "https://github.com/luxuxl/webdav-mount-mac/releases/download/v1.0.14/webdav-mount-1.0.14-amd64.tar.gz"
+    sha256 "4976cbb63a588525ada792e2dea6f4677127977ea34a1990e3e6e16a4c9eafe9"
   end
 
   def install
